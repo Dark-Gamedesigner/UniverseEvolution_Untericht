@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 621741122458400149}
   - component: {fileID: 1482756668493307279}
   - component: {fileID: 4677936291258603035}
+  - component: {fileID: 1731002481890807311}
   m_Layer: 0
   m_Name: Mond
   m_TagString: Untagged
@@ -171,3 +172,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlanetSun
   Level: 1
   Next: {fileID: 1239902518497071595, guid: 2c28405673678ea49bbaa5017f6d1045, type: 3}
+--- !u!114 &1731002481890807311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7409486781231601468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1e9877031ff592419415352ae90b6d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
