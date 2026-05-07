@@ -1,14 +1,22 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class UltimatController : MonoBehaviour
 {
     private float _charge;
+    private Slider _slider;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
+    void Start(){
+        _slider = GetComponent<Slider>();
         ResetController.GameReset.AddListener(OnReset);
         PlanetSun.Merge.AddListener(OnMerge);
+    }
+
+    [ContextMenu("Charge FullY")]
+    private void ChargeFully(){
+        _charge = 1;
+        UpdateUI();
     }
 
     private void OnMerge(int level, Vector3 position){
@@ -18,7 +26,7 @@ public class UltimatController : MonoBehaviour
     }
 
     private void UpdateUI(){
-        // TODO
+        _slider.value = _charge;
     }
 
     private void OnReset(){
@@ -38,6 +46,11 @@ public class UltimatController : MonoBehaviour
                 Destroy(hit.gameObject);
                 succesful = true;
                 break;
+            }
+
+            if (succesful){
+                _charge = 0;
+                UpdateUI();
             }
         }
     }
